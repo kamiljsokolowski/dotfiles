@@ -5,3 +5,24 @@ tmux/resurrect
 nvim/lazy-lock.json
 zsh/.zcompdump*
 zsh/.zsh_history
+zsh/.zsh_sessions/
+
+# Claude Code runtime state
+claude/jobs/
+claude/daemon*
+claude/gh-pr-status-cache.json
+claude/remote-settings*
+claude/policy-limits.json*
+claude/state
+claude/rm-guard
+claude/.last-cleanup
+claude/settings.local.json
+
+# Dynatrace-specific
+# Juno catalog skills/agents (installed, not owned here)
+claude/skills/dt-*/
+claude/agents/dt-*
+
+# ico-ai-tooling install state
+claude/.ico-ai-tooling-manifest.json
+claude/.ico-ai-tooling.lock

@@ -48,3 +48,15 @@
     side-by-side = true
     line-numbers = true
     true-color = always
+[credential "https://github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[user]
+	email = kamil.sokolowski@dynatrace.com
+	name = Kamil Sokolowski
+[url "git@github-emu:dtrnd-developer-platform/"]
+	insteadOf = git@github.com:dtrnd-developer-platform/
+	insteadOf = https://github.com/dtrnd-developer-platform/
